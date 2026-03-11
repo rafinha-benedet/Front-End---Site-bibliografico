@@ -1,0 +1,123 @@
+html {
+    font-family: helvetica;
+}
+
+p {
+    font-size: 25px;
+    text-align: justify;
+}
+
+h2 {
+    font-size: 35px;
+}
+
+.container {
+    max-width: 1100px;
+    position: relative;
+    margin: 50px auto;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* Header */
+.header {
+    text-align: center;
+}
+
+.main-title {
+    font-size: 60px;
+    text-transform: uppercase ;
+    margin-block-end: 0.1em;
+}
+
+.main-subtitle {
+    font-style: italic;
+    font-size: 25px;
+    margin-block-start: 0.1em;
+    text-align: center;
+}
+
+/* Imagem destaque */
+.featured-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    text-align: center;
+}
+
+.featured-image figure {
+    margin: 0px;
+    text-align: center;
+}
+
+.featured-image figcaption {
+    margin: 10px;
+    font-style: italic;
+}
+
+/* Biografia */
+.biography-container {
+    padding: 20px 0;
+    margin: 25px 0;
+}
+
+/* citações */
+.quotes-container {
+    background-color: #ddd;
+    padding: 30px;
+}
+
+.quotes-container blockquote {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.quotes-container p {
+    font-size: 20px;
+    font-style: italic;
+    margin-left: 40px;
+}
+
+/* Discografias */
+.band-artists {
+    padding: 20px 0;
+    margin: 25px 0;
+}
+
+.band-artists li {
+    height: 30px;
+    font-size: 25px;
+}
+
+/* Discografias */
+.discographies {
+    padding: 20px 0;
+    margin: 25px 0;
+}
+
+.gallery {
+    display: flex;
+    justify-content: left;
+    gap: 20px;   
+}
+
+
+.gallery figure {
+    margin: 0;                
+    width: 200px;             
+    text-align: left;
+}
+
+.gallery img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.gallery figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    width: 140px;  
+}
